@@ -3,7 +3,7 @@
 http://127.0.0.1/dvwa/
 
 ## 请求
-GET /DVWA/vulnerabilities/sqli/?id=1&Submit=Submit
+GET /dvwa/vulnerabilities/sqli/?id=1&Submit=Submit
 
 ## Payload
 ```
