@@ -1,0 +1,25 @@
+# Obsidian
+.obsidian/
+.trash/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.bak
+
+# 虚拟机 / 大文件
+*.ova
+*.vmdk
+*.iso
+*.zip
+*.7z
+
+# 敏感信息
+*.key
+*.pem
+.env
+passwords.txt
+cookies.txt
