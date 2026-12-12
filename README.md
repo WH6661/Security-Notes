@@ -9,12 +9,13 @@
   - [DVWA](wp/dvwa/)
   - [Pikachu](wp/pikachu/)
   - [upload-labs](wp/upload-labs/)
+  - [sqli-labs]()
 - [poc/](poc/)：Python/Shell 检测脚本
 
 ## 进度
 
 - [x] DVWA SQL 注入 Low
-- [ ] DVWA SQL 注入 Medium / High
+- [x] DVWA SQL 注入 Medium / High
 - [ ] DVWA XSS（Reflected / Stored / DOM）
 - [ ] DVWA 文件上传
 - [ ] Pikachu 越权 / SSRF

